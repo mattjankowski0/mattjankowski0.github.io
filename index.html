@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Matthew Jankowski — 3rd year Electrical Engineering student focusing on RF and Engineering Physics.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="matthew jankowski">
+  <meta property="og:description" content="3rd year electrical engineering — rf & engineering physics">
+  <meta property="og:url" content="https://mattjankowski0.github.io">
+  <title>matthew jankowski</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="app">
+      <div class="frame">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="emblem" aria-hidden="true">
+            <!-- Minimalist Smith Chart / RF Crosshair SVG -->
+            <svg viewBox="0 0 120 120" width="108" height="108" xmlns="http://www.w3.org/2000/svg">
+              <!-- Outer Smith chart boundary -->
+              <circle cx="60" cy="60" r="46" fill="none" stroke="#fff" stroke-width="1.2"/>
+              <!-- Constant resistance circles -->
+              <circle cx="76" cy="60" r="30" fill="none" stroke="#fff" stroke-width="0.8" stroke-dasharray="2 2"/>
+              <circle cx="90" cy="60" r="16" fill="none" stroke="#fff" stroke-width="0.8"/>
+              <!-- Reactance arcs -->
+              <path d="M 106 60 A 46 46 0 0 1 60 14" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.7"/>
+              <path d="M 106 60 A 46 46 0 0 0 60 106" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.7"/>
+              <!-- Axes -->
+              <line x1="6" y1="60" x2="114" y2="60" stroke="#fff" stroke-width="1"/>
+              <line x1="60" y1="6" x2="60" y2="114" stroke="#fff" stroke-width="0.7" stroke-dasharray="2 3"/>
+              <!-- Damped RF wave overlay -->
+              <path d="M 18 60 Q 28 36, 38 60 T 58 60 T 78 60 T 98 60" fill="none" stroke="#fff" stroke-width="1.3"/>
+              <!-- Center match point -->
+              <circle cx="60" cy="60" r="2.5" fill="#fff"/>
+              <circle cx="106" cy="60" r="2" fill="#000" stroke="#fff" stroke-width="1"/>
+              <circle cx="14" cy="60" r="2" fill="#000" stroke="#fff" stroke-width="1"/>
+            </svg>
+          </div>
+
+          <h1 class="site-title">matthew</h1>
+
+          <div class="info">
+            <div class="stat">
+              <p class="stat-label">program</p>
+              <p>ee — year 3</p>
+            </div>
+            <div class="rule"></div>
+            <div class="stat">
+              <p class="stat-label">focus</p>
+              <p>rf &amp; eng phys</p>
+            </div>
+            <div class="rule"></div>
+            <div class="stat">
+              <p class="stat-label">updated</p>
+              <p>dec 2026</p>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main content area -->
+        <main class="main">
+          <nav class="nav" aria-label="Primary">
+            <ul>
+              <li class="selected" data-tab="home"><a href="#home">home</a></li>
+              <li data-tab="projects"><a href="#projects">projects</a></li>
+              <li data-tab="about"><a href="#about">about</a></li>
+              <li data-tab="links"><a href="#links">links</a></li>
+            </ul>
+          </nav>
+
+          <article class="article">
+            <!-- HOME -->
+            <section id="tab-home" class="tab-panel active">
+              <div class="home-layout">
+                <div class="banner">
+                  <p>matthew jankowski</p>
+                </div>
+
+                <p class="intro">
+                  third-year electrical engineering student focused on rf systems
+                  and engineering physics. this site is a work in progress — feel
+                  free to look around at what i'm building, studying, and
+                  listening to.
+                </p>
+
+                <div class="badges" aria-label="Topics">
+                  <span class="badge">ee // yr 3</span>
+                  <span class="badge">rf &amp; microwave</span>
+                  <span class="badge">eng physics</span>
+                  <span class="badge">hardware</span>
+                </div>
+
+                <!-- Live / Recent Spotify Track via Last.fm -->
+                <div class="track-wrap" id="spotify-widget">
+                  <div class="track-header">
+                    <span id="track-status" class="track-status">listening:</span>
+                    <a class="track-profile-link" href="https://www.last.fm/user/swagkushkilla" target="_blank" rel="noopener noreferrer">last.fm &#8599;</a>
+                  </div>
+                  <a id="track-card" class="last-track" href="https://www.last.fm/user/swagkushkilla" target="_blank" rel="noopener noreferrer">
+                    <div class="album-art" id="album-art">
+                      <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">
+                        <rect width="48" height="48" fill="#000"/>
+                        <circle cx="24" cy="24" r="16" fill="none" stroke="#fff" stroke-width="1"/>
+                        <circle cx="24" cy="24" r="10" fill="none" stroke="#fff" stroke-width="0.6" stroke-dasharray="2 2"/>
+                        <circle cx="24" cy="24" r="3" fill="#fff"/>
+                      </svg>
+                    </div>
+                    <div class="song-info">
+                      <p class="song-title" id="song-title">loading track...</p>
+                      <p class="song-album" id="song-album">spotify via last.fm</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </section>
+
+            <!-- PROJECTS -->
+            <section id="tab-projects" class="tab-panel">
+              <h2 class="section-heading">projects</h2>
+              <p class="muted-note">// placeholders — swap in your builds &amp; labs</p>
+
+              <ul class="item-list">
+                <li>
+                  <div class="item-head">
+                    <span class="item-title">01 / rf front-end &amp; impedance matching</span>
+                    <span class="item-meta">placeholder</span>
+                  </div>
+                  <p class="item-desc">
+                    microstrip matching network and s-parameter characterization
+                    for a 2.4 ghz receiver chain.
+                  </p>
+                </li>
+                <li>
+                  <div class="item-head">
+                    <span class="item-title">02 / planar antenna design</span>
+                    <span class="item-meta">placeholder</span>
+                  </div>
+                  <p class="item-desc">
+                    em simulation, fabrication, and vna return-loss testing of a
+                    compact patch / dipole element.
+                  </p>
+                </li>
+                <li>
+                  <div class="item-head">
+                    <span class="item-title">03 / low-noise instrumentation amp</span>
+                    <span class="item-meta">placeholder</span>
+                  </div>
+                  <p class="item-desc">
+                    analog signal conditioning and noise-floor measurements for
+                    applied physics lab sensors.
+                  </p>
+                </li>
+              </ul>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="tab-about" class="tab-panel">
+              <h2 class="section-heading">about</h2>
+              <p class="body-copy">
+                i'm matthew jankowski, a third-year electrical engineering student.
+                my main interests sit at the intersection of rf engineering,
+                electromagnetics, and engineering physics — from wave propagation
+                and high-frequency circuits to fundamental device physics.
+              </p>
+
+              <div class="two-col">
+                <div>
+                  <h3 class="sub-heading">focus</h3>
+                  <ul class="plain-list">
+                    <li>rf &amp; microwave circuits</li>
+                    <li>electromagnetics &amp; antennas</li>
+                    <li>engineering physics</li>
+                    <li>analog &amp; mixed-signal hardware</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="sub-heading">tools (placeholder)</h3>
+                  <ul class="plain-list">
+                    <li>kicad / ltspice / hfss</li>
+                    <li>vna &amp; spectrum analyzer</li>
+                    <li>matlab / python / c</li>
+                    <li>linux &amp; git</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <!-- LINKS -->
+            <section id="tab-links" class="tab-panel">
+              <h2 class="section-heading">links</h2>
+              <ul class="link-list">
+                <li>
+                  <span class="link-label">github</span>
+                  <a href="https://github.com/mattjankowski0" target="_blank" rel="noopener noreferrer">github.com/mattjankowski0 &#8599;</a>
+                </li>
+                <li>
+                  <span class="link-label">listening</span>
+                  <a id="links-spotify" href="https://www.last.fm/user/swagkushkilla" target="_blank" rel="noopener noreferrer">last.fm/user/swagkushkilla &#8599;</a>
+                </li>
+                <li>
+                  <span class="link-label">spotify</span>
+                  <a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer">open.spotify.com [placeholder] &#8599;</a>
+                </li>
+                <li>
+                  <span class="link-label">email</span>
+                  <a href="mailto:placeholder@example.com">placeholder@example.com</a>
+                </li>
+                <li>
+                  <span class="link-label">linkedin</span>
+                  <a href="#" aria-disabled="true">linkedin.com/in/placeholder</a>
+                </li>
+              </ul>
+            </section>
+          </article>
+        </main>
+      </div>
+
+      <footer class="footer">
+        <span>mattjankowski0.github.io</span>
+        <span class="footer-links">
+          <a id="footer-listening" href="https://www.last.fm/user/swagkushkilla" target="_blank" rel="noopener noreferrer">listening &#8599;</a>
+          <span>/</span>
+          <a href="https://github.com/mattjankowski0/mattjankowski0.github.io" target="_blank" rel="noopener noreferrer">source &#8599;</a>
+        </span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
