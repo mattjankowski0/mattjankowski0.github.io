@@ -1,8 +1,16 @@
+@font-face {
+  font-family: "Monocraft";
+  src: url("fonts/Monocraft.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --fg: #ffffff;
-  --bg: #000000;
-  --muted: rgba(255, 255, 255, 0.7);
-  --dim: rgba(255, 255, 255, 0.35);
+  --bg: #5e0909;
+  --muted: rgba(255, 255, 255, 0.72);
+  --dim: rgba(255, 255, 255, 0.38);
 }
 
 *,
@@ -51,11 +59,13 @@ body {
   background-color: var(--bg);
   color: var(--fg);
   height: 100vh;
-  font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
-  font-size: 13px;
-  line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
+  font-family: "Monocraft", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  text-transform: lowercase;
+  -webkit-font-smoothing: none;
   -moz-osx-font-smoothing: grayscale;
+  font-smooth: never;
   overflow: hidden;
 }
 
@@ -124,26 +134,32 @@ a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   width: 224px;
   flex-shrink: 0;
-  padding: 1.25rem 1rem;
+  padding: 1rem;
   border-right: 1px dotted var(--fg);
 }
 
 .emblem {
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.5rem;
 }
 
-.emblem svg {
+.emblem img {
   display: block;
+  width: 104px;
+  height: 104px;
+  object-fit: contain;
+  filter: invert(100%) contrast(140%);
+  mix-blend-mode: screen;
 }
 
 .site-title {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 2.35rem;
+  font-family: "Monocraft", ui-monospace, monospace;
+  font-size: 1.6rem;
   font-weight: 400;
-  letter-spacing: 0.04em;
-  line-height: 1.05;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
   text-align: center;
 }
 
@@ -245,10 +261,10 @@ a:hover {
 
 .nav a {
   border-bottom: none;
-  font-family: Georgia, "Times New Roman", serif;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-size: 0.9rem;
+  font-family: "Monocraft", ui-monospace, monospace;
+  text-transform: lowercase;
+  letter-spacing: 0.04em;
+  font-size: 0.82rem;
   line-height: 1;
   opacity: 0.72;
   padding: 0.2rem 0;
@@ -303,10 +319,10 @@ a:hover {
 }
 
 .banner {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 2rem;
-  line-height: 1.1;
-  letter-spacing: 0.03em;
+  font-family: "Monocraft", ui-monospace, monospace;
+  font-size: 1.4rem;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
   margin: 0.15rem 0 0.75rem;
 }
 
@@ -380,7 +396,7 @@ a:hover {
 }
 
 .last-track:hover .song-album {
-  color: rgba(0, 0, 0, 0.7);
+  color: rgba(94, 9, 9, 0.72);
 }
 
 .last-track:hover .album-art {
@@ -431,10 +447,10 @@ a:hover {
 
 /* Sub-pages */
 .section-heading {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.45rem;
+  font-family: "Monocraft", ui-monospace, monospace;
+  font-size: 1.2rem;
   font-weight: 400;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   margin-bottom: 0.5rem;
 }
 
@@ -501,9 +517,9 @@ a:hover {
 }
 
 .sub-heading {
-  font-family: Georgia, "Times New Roman", serif;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  font-family: "Monocraft", ui-monospace, monospace;
+  text-transform: lowercase;
+  letter-spacing: 0.04em;
   font-size: 0.78rem;
   margin-bottom: 0.4rem;
 }

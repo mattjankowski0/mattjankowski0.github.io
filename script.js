@@ -97,7 +97,7 @@
 
       const spotUrl = spotifySearchUrl(artist, name);
       cardEl.href = spotUrl;
-      cardEl.title = `Open "${displayTitle}" on Spotify`;
+      cardEl.title = `open "${displayTitle.toLowerCase()}" on spotify`;
 
       if (footerListeningEl) {
         footerListeningEl.href = spotUrl;
