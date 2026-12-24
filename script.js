@@ -10,6 +10,7 @@
 
   function activateTab(tabName) {
     const target = validTabs.has(tabName) ? tabName : "home";
+    document.body.classList.toggle("on-home", target === "home");
     navItems.forEach((li) => {
       li.classList.toggle("selected", li.dataset.tab === target);
     });
@@ -121,4 +122,22 @@
 
   fetchLatestTrack();
   setInterval(fetchLatestTrack, 30000);
+
+  // --- Lightbox for home gallery pics & gifs (jetskis.xyz style) ---
+  const galleryEl = document.getElementById("home-gallery");
+  const lightboxEl = document.getElementById("lightbox");
+  if (galleryEl && lightboxEl && lightboxEl.showModal) {
+    const fullImg = lightboxEl.querySelector("img");
+    galleryEl.addEventListener("click", (e) => {
+      const trigger = e.target.closest(".lightbox-trigger");
+      if (!trigger) return;
+      const thumb = trigger.querySelector("img");
+      if (!thumb) return;
+      fullImg.src = trigger.dataset.full || thumb.currentSrc || thumb.src;
+      fullImg.alt = thumb.alt || "";
+      lightboxEl.showModal();
+    });
+    lightboxEl.addEventListener("click", () => lightboxEl.close());
+    lightboxEl.addEventListener("close", () => fullImg.removeAttribute("src"));
+  }
 })();

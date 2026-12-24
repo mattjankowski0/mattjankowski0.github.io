@@ -11,7 +11,7 @@
   <title>matthew jankowski</title>
   <link rel="preload" href="fonts/Monocraft.otf" as="font" type="font/opentype" crossorigin>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <div class="container">
@@ -174,8 +174,16 @@
         </span>
       </footer>
     </div>
+
+    <!-- Home-only masonry media gallery (jetskis.xyz style) -->
+    <section id="home-gallery" class="home-gallery" aria-label="gallery"></section>
   </div>
 
-  <script src="script.js"></script>
+  <dialog id="lightbox" class="lightbox">
+    <button type="button" class="lightbox-close" aria-label="close">&times;</button>
+    <img alt="">
+  </dialog>
+
+  <script src="script.js?v=2"></script>
 </body>
 </html>
