@@ -726,8 +726,8 @@ body.project-page {
 /* Home-page masonry media feed (jetskis.xyz style) */
 .home-gallery {
   width: 100%;
-  max-width: 920px;
-  margin: 3.5rem auto 0;
+  max-width: 44rem;
+  margin: 2.5rem auto 0;
 }
 
 .home-gallery:empty,
@@ -738,19 +738,19 @@ body:not(.on-home) .home-gallery {
 .gallery-masonry {
   display: block;
   columns: 2;
-  column-gap: 24px;
+  column-gap: 18px;
 }
 
 .gallery-item {
   display: block;
-  margin: 0 0 24px;
+  margin: 0 0 18px;
   break-inside: avoid;
 }
 
 .gallery-item--video {
   column-span: all;
-  max-width: 450px;
-  margin: 0 auto 28px;
+  max-width: 420px;
+  margin: 0 auto 24px;
 }
 
 .video-embed {
