@@ -704,9 +704,17 @@ body.project-page {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 0.5rem;
   margin-top: 0.45rem;
   font-size: 0.7rem;
   color: var(--muted);
+}
+
+.visit-counter {
+  border: 1px solid var(--dim);
+  padding: 0.08rem 0.45rem;
+  color: var(--fg);
+  letter-spacing: 0.06em;
 }
 
 .footer-links {

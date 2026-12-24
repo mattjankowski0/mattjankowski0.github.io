@@ -123,6 +123,28 @@
   fetchLatestTrack();
   setInterval(fetchLatestTrack, 30000);
 
+  // --- Retro visitor counter (Abacus) ---
+  const visitEl = document.getElementById("visit-count");
+  if (visitEl) {
+    const COUNTER_KEY = "mattjankowski0.github.io/visits";
+    const alreadyCounted = sessionStorage.getItem("visit_counted") === "1";
+    const action = alreadyCounted ? "get" : "hit";
+
+    fetch(`https://abacus.jasoncameron.dev/${action}/${COUNTER_KEY}`, {
+      cache: "no-store",
+    })
+      .then((res) => (res.ok ? res.json() : Promise.reject(res.status)))
+      .then((data) => {
+        if (typeof data.value === "number") {
+          visitEl.textContent = String(data.value).padStart(5, "0");
+          sessionStorage.setItem("visit_counted", "1");
+        }
+      })
+      .catch(() => {
+        visitEl.textContent = "-----";
+      });
+  }
+
   // --- Lightbox for home gallery pics & gifs (jetskis.xyz style) ---
   const galleryEl = document.getElementById("home-gallery");
   const lightboxEl = document.getElementById("lightbox");
