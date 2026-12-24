@@ -570,6 +570,10 @@ a:hover {
   gap: 0.35rem;
 }
 
+.media-card.featured {
+  grid-column: 1 / -1;
+}
+
 .media-card a {
   display: block;
   border: 1px solid var(--fg);
