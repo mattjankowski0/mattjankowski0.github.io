@@ -521,22 +521,18 @@ body.project-page {
   height: auto;
 }
 
-.project-page .container {
-  align-items: stretch;
-  justify-content: flex-start;
+.project-wrap {
+  width: 100%;
   min-height: 100vh;
   padding: 1.25rem 1.75rem;
 }
 
-.project-page .app {
+.project-shell {
+  display: block;
   width: 100%;
-  max-width: none;
-}
-
-.project-page .frame {
-  flex-direction: column;
-  height: auto;
   min-height: calc(100vh - 4rem);
+  border: 1px solid var(--fg);
+  background: var(--bg);
 }
 
 .project-topbar {
@@ -573,20 +569,17 @@ body.project-page {
   display: none;
 }
 
-.project-page .main {
+.project-main {
+  display: block;
+  width: 100%;
   padding: 1.5rem 2rem 2rem;
 }
 
-.project-page .article {
-  overflow: visible;
-  padding-right: 0;
-}
-
-.project-page .body-copy {
+.project-main .body-copy {
   max-width: 72ch;
 }
 
-.project-page .spec-list {
+.project-main .spec-list {
   max-width: 34rem;
 }
 
@@ -721,7 +714,7 @@ body.project-page {
     grid-template-columns: 1fr;
   }
 
-  .project-page .container {
+  .project-wrap {
     padding: 0.75rem;
   }
 
@@ -730,7 +723,7 @@ body.project-page {
     justify-content: center;
   }
 
-  .project-page .main {
+  .project-main {
     padding: 1rem;
   }
 }
