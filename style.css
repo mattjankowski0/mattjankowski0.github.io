@@ -148,6 +148,14 @@ a:hover {
   width: 100%;
 }
 
+.emblem-link {
+  border-bottom: none;
+}
+
+.emblem-link:hover {
+  text-shadow: none;
+}
+
 .emblem img {
   display: block;
   width: 188px;
@@ -498,6 +506,118 @@ a:hover {
   text-transform: lowercase;
 }
 
+/* Dedicated project pages */
+.project-page .app {
+  width: 50rem;
+}
+
+.project-page .frame {
+  height: 33rem;
+}
+
+.back-link {
+  display: inline-block;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin-bottom: 0.65rem;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.project-sub {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px dotted var(--dim);
+}
+
+.spec-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.76rem;
+}
+
+.spec-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px dotted var(--dim);
+}
+
+.spec-key {
+  color: var(--muted);
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.media-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.media-card a {
+  display: block;
+  border: 1px solid var(--fg);
+  overflow: hidden;
+}
+
+.media-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.media-placeholder {
+  border: 1px dotted var(--fg);
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.75rem;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.media-card figcaption {
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.log-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.log-list li {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.log-date {
+  color: var(--fg);
+  flex-shrink: 0;
+}
+
 /* Footer */
 .footer {
   display: flex;
@@ -562,8 +682,17 @@ a:hover {
     margin-top: 1.25rem;
   }
 
-  .two-col {
+  .two-col,
+  .media-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-page .app {
+    width: 100%;
+  }
+
+  .project-page .frame {
+    height: auto;
   }
 
   .footer {
