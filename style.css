@@ -506,20 +506,87 @@ a:hover {
   text-transform: lowercase;
 }
 
-/* Dedicated project pages */
+/* Dedicated full-screen project pages */
+html.project-page,
+body.project-page {
+  overflow: auto;
+  height: auto;
+}
+
+.project-page .container {
+  align-items: stretch;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 1.25rem 1.75rem;
+}
+
 .project-page .app {
-  width: 50rem;
+  width: 100%;
+  max-width: none;
 }
 
 .project-page .frame {
-  height: 33rem;
+  flex-direction: column;
+  height: auto;
+  min-height: calc(100vh - 4rem);
+}
+
+.project-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.75rem 1.75rem;
+  border-bottom: 1px dotted var(--fg);
+}
+
+.topbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+}
+
+.topbar-brand img {
+  display: block;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  filter: invert(100%) contrast(140%);
+  mix-blend-mode: screen;
+}
+
+.project-topbar .nav {
+  margin-bottom: 0;
+}
+
+.project-topbar .nav::after {
+  display: none;
+}
+
+.project-page .main {
+  padding: 1.5rem 2rem 2rem;
+}
+
+.project-page .article {
+  overflow: visible;
+  padding-right: 0;
+}
+
+.project-page .body-copy {
+  max-width: 72ch;
+}
+
+.project-page .spec-list {
+  max-width: 34rem;
 }
 
 .back-link {
   display: inline-block;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: var(--muted);
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.75rem;
 }
 
 .project-header {
@@ -528,11 +595,12 @@ a:hover {
   align-items: baseline;
   gap: 0.75rem;
   flex-wrap: wrap;
+  margin-bottom: 0.25rem;
 }
 
 .project-sub {
-  margin-top: 1rem;
-  padding-top: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 0.85rem;
   border-top: 1px dotted var(--dim);
 }
 
@@ -542,7 +610,7 @@ a:hover {
   flex-direction: column;
   gap: 0.3rem;
   margin-bottom: 0.75rem;
-  font-size: 0.76rem;
+  font-size: 0.78rem;
 }
 
 .spec-list li {
@@ -560,14 +628,14 @@ a:hover {
 .media-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.85rem;
-  margin-top: 0.5rem;
+  gap: 1.5rem;
+  margin-top: 0.85rem;
 }
 
 .media-card {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.45rem;
 }
 
 .media-card.featured {
@@ -575,31 +643,33 @@ a:hover {
 }
 
 .media-card a {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid var(--fg);
-  overflow: hidden;
+  background: var(--bg);
+}
+
+.media-card a:hover {
+  outline: 1px solid var(--fg);
+  outline-offset: 2px;
 }
 
 .media-card img {
   display: block;
   width: 100%;
   height: auto;
+  object-fit: contain;
 }
 
-.media-placeholder {
-  border: 1px dotted var(--fg);
-  aspect-ratio: 4 / 3;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 0.75rem;
-  font-size: 0.7rem;
-  color: var(--muted);
+.media-card.featured img {
+  max-height: 75vh;
+  width: auto;
+  max-width: 100%;
 }
 
 .media-card figcaption {
-  font-size: 0.7rem;
+  font-size: 0.74rem;
   color: var(--muted);
 }
 
@@ -636,6 +706,25 @@ a:hover {
   display: flex;
   gap: 0.45rem;
   align-items: center;
+}
+
+@media only screen and (max-width: 900px) {
+  .media-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-page .container {
+    padding: 0.75rem;
+  }
+
+  .project-topbar {
+    padding: 0.75rem 1rem;
+    justify-content: center;
+  }
+
+  .project-page .main {
+    padding: 1rem;
+  }
 }
 
 /* Mobile */
