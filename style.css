@@ -726,8 +726,8 @@ body.project-page {
 /* Home-page masonry media feed (jetskis.xyz style) */
 .home-gallery {
   width: 100%;
-  max-width: 44rem;
-  margin: 2.5rem auto 0;
+  max-width: 48rem;
+  margin: 2.75rem auto 0;
 }
 
 .home-gallery:empty,
@@ -738,27 +738,44 @@ body:not(.on-home) .home-gallery {
 .gallery-masonry {
   display: block;
   columns: 2;
-  column-gap: 18px;
+  column-gap: 22px;
 }
 
 .gallery-item {
   display: block;
-  margin: 0 0 18px;
+  margin: 0 0 22px;
   break-inside: avoid;
 }
 
+.gallery-item:nth-child(3n) {
+  margin-bottom: 32px;
+}
+
+.gallery-item.nudge-left {
+  width: 91%;
+  margin-right: auto;
+}
+
+.gallery-item.nudge-right {
+  width: 91%;
+  margin-left: auto;
+}
+
 .gallery-item--video {
-  column-span: all;
-  max-width: 420px;
-  margin: 0 auto 24px;
+  margin-bottom: 26px;
 }
 
 .video-embed {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  border: 1px solid var(--fg);
+  border: 1px solid rgba(255, 255, 255, 0.3);
   background: #000;
+  transition: border-color 120ms ease;
+}
+
+.video-embed:hover {
+  border-color: var(--fg);
 }
 
 .video-embed iframe {
@@ -871,6 +888,11 @@ body:not(.on-home) .home-gallery {
 @media only screen and (max-width: 599px) {
   .gallery-masonry {
     columns: 1;
+  }
+
+  .gallery-item.nudge-left,
+  .gallery-item.nudge-right {
+    width: 100%;
   }
 }
 
