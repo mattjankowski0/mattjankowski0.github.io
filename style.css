@@ -142,62 +142,19 @@ a:hover {
 }
 
 .emblem {
-  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
 }
 
 .emblem img {
   display: block;
-  width: 104px;
-  height: 104px;
+  width: 188px;
+  height: 188px;
   object-fit: contain;
   filter: invert(100%) contrast(140%);
   mix-blend-mode: screen;
-}
-
-.site-title {
-  font-family: "Monocraft", ui-monospace, monospace;
-  font-size: 1.6rem;
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  line-height: 1.15;
-  text-align: center;
-}
-
-.site-title::after {
-  content: "";
-  display: block;
-  width: 4rem;
-  margin: 0.55rem auto 0;
-  border-bottom: 1px solid var(--fg);
-}
-
-.info {
-  margin-top: 0.85rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  gap: 0.45rem;
-}
-
-.stat {
-  text-align: center;
-  opacity: 0.82;
-  font-size: 0.76rem;
-  line-height: 1.35;
-}
-
-.stat-label {
-  opacity: 0.65;
-  font-size: 0.68rem;
-  text-transform: lowercase;
-}
-
-.rule {
-  width: 2rem;
-  border-bottom: 1px solid var(--fg);
-  opacity: 0.6;
 }
 
 /* Main panel */
@@ -331,22 +288,6 @@ a:hover {
   color: var(--muted);
   max-width: 34ch;
   margin-bottom: 1rem;
-}
-
-.badges {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.45rem;
-  margin-bottom: 1rem;
-}
-
-.badge {
-  border: 1px solid var(--fg);
-  padding: 0.15rem 0.45rem;
-  font-size: 0.68rem;
-  letter-spacing: 0.04em;
-  opacity: 0.85;
 }
 
 /* Monochrome LastTrack / Spotify card */
@@ -598,18 +539,9 @@ a:hover {
     padding: 1rem;
   }
 
-  .site-title::after {
-    display: none;
-  }
-
-  .info {
-    flex-direction: row;
-    justify-content: space-around;
-    margin-top: 0.65rem;
-  }
-
-  .rule {
-    display: none;
+  .emblem img {
+    width: 140px;
+    height: 140px;
   }
 
   .main {
